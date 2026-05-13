@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Parat - Sign In</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        ::-webkit-scrollbar {
+            display: none;
+        }
+
+        * {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { 'rc-red': '#EE1C25', 'bg-cream': '#FFF9F0' } } } }
+    </script>
+</head>
+
+<body class="bg-gray-200 flex items-center justify-center min-h-screen overflow-hidden sm:p-4">
+
+    <div
+        class="relative w-full h-full sm:w-[390px] sm:h-[844px] bg-bg-cream sm:rounded-[3rem] sm:shadow-2xl overflow-hidden flex flex-col sm:border-[8px] sm:border-gray-900">
+        <!-- Status Bar -->
+        <div class="h-12 shrink-0 flex justify-between items-center px-6 pt-2 z-50">
+            <span class="text-[15px] font-semibold text-gray-900">9:41</span>
+            <div class="flex gap-1.5 items-center">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                        d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4l2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z" />
+                </svg>
+                <div class="w-6 h-3 border border-gray-900 rounded-sm relative">
+                    <div class="absolute inset-0.5 bg-gray-900 rounded-[1px]" style="width:75%"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content -->
+        <main class="flex-1 overflow-y-auto pb-20 relative flex flex-col items-center justify-center px-6">
+            <img src="assets/cross.png" alt="Red Cross Logo" class="w-32 h-32 mb-8 animate-pulse drop-shadow-md">
+            
+            <h1 class="text-3xl font-extrabold text-gray-900 mb-2 text-center">Welcome to Parat</h1>
+            <p class="text-gray-500 mb-10 text-center text-sm font-medium">Please select your account type to continue.</p>
+
+            <div class="w-full space-y-4">
+                <button onclick="window.location.href='volunteer.html'"
+                    class="w-full bg-rc-red text-white font-bold py-4 rounded-2xl text-lg shadow-lg hover:shadow-xl transition transform hover:-translate-y-1 active:scale-95 flex items-center justify-center gap-3">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                    Sign in as Volunteer
+                </button>
+                
+                <button onclick="window.location.href='organizer.html'"
+                    class="w-full bg-teal-700 text-white font-bold py-4 rounded-2xl text-lg shadow-lg hover:shadow-xl transition transform hover:-translate-y-1 active:scale-95 flex items-center justify-center gap-3">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                    Sign in as Organizer
+                </button>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
